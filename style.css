@@ -1,0 +1,18 @@
+img{
+  width: 460px;
+  height:300px;
+  border-style: dotted;
+  border-color: yellow;
+}
+body {
+  background-color: #ebd478;
+}
+.questions {
+  width: 750px;
+  margin: 0px auto; 
+}
+
+.results {
+  border:solid 3px olive;
+  display:none;
+}
